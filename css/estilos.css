@@ -1,0 +1,157 @@
+/* ============================================== */
+/* ESTILOS GENERALES - DISEÑO ÚNICO Y DIFERENTE */
+/* ============================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+}
+
+body {
+    background-color: #f8f5f0; /* Color arena / crema - nuevo */
+    color: #2c3e50; /* Texto azul grisáceo oscuro */
+    display: flex; /* Pone el menú a la izquierda */
+}
+
+/* ============================================== */
+/* 📌 MENÚ LATERAL IZQUIERDO - ESTILO NUEVO */
+/* ============================================== */
+.panel-lateral {
+    background-color: #2c5f2d; /* 🟢 Verde oscuro - Color nuevo y único */
+    width: 210px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 25px 10px;
+    box-shadow: 3px 0 8px rgba(0,0,0,0.2);
+}
+
+/* LOGO MUY GRANDE COMO LO PEDISTE */
+.contenedor-logo {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #97bc62; /* Verde claro */
+    padding-bottom: 20px;
+}
+
+.logo-grande {
+    width: 160px; /* 🚀 Tamaño grande, diferente a todos los demás */
+    height: auto;
+    border-radius: 8px;
+    background-color: white;
+    padding: 5px;
+}
+
+/* ESTILO DE LOS ENLACES */
+.menu ul {
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    background-color: #40916c; /* Verde medio */
+    color: white;
+    text-decoration: none;
+    padding: 13px 10px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    font-size: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border-left: 5px solid #1b4332;
+}
+
+/* Efecto al pasar el mouse */
+.menu a:hover {
+    background-color: #97bc62;
+    color: #1b4332;
+    transform: scale(1.05); /* Efecto de crecer un poco */
+}
+
+/* PÁGINA ACTIVA (donde estás parado) */
+.menu a.activo {
+    background-color: #f9a620; /* 🟡 Naranja / Dorado para resaltar */
+    color: #2c3e50;
+    font-weight: bold;
+    border-left: 5px solid #d67b00;
+}
+
+/* ============================================== */
+/* 📄 CONTENIDO PRINCIPAL A LA DERECHA */
+/* ============================================== */
+.contenido-principal {
+    margin-left: 210px; /* Deja espacio al menú */
+    width: calc(100% - 210px);
+}
+
+/* CABECERA */
+.cabecera {
+    background: linear-gradient(to right, #40916c, #97bc62); /* Degradado verde */
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 4px solid #f9a620;
+}
+
+.cabecera h1 {
+    font-size: 28px;
+    letter-spacing: 1.5px;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.cabecera p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* ============================================== */
+/* SECCIONES Y TEXTO */
+/* ============================================== */
+.contenido {
+    padding: 30px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #2c5f2d;
+    font-size: 24px;
+    margin: 20px 0 12px;
+    border-bottom: 2px solid #97bc62;
+    padding-bottom: 4px;
+}
+
+h3 {
+    color: #1b4332;
+    font-size: 19px;
+    margin: 15px 0 8px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+/* IMÁGENES - ESTILO DIFERENTE */
+.imagen-destacada, .imagen-grande {
+    width: 100%;
+    border-radius: 6px;
+    border: 3px solid #40916c;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.imagen-lado {
+    width: 50%;
+    float: right;
+    margin: 0 0 15px 20px;
+    border: 3px solid #f9a620;
+    border-radius: 6px;
+}
+
+.imagen-baja
